@@ -1,0 +1,19 @@
+# Python
+backend/venv/
+venv/
+env/
+.venv/
+
+__pycache__/
+*.pyc
+
+# Environment
+.env
+
+# Flutter
+.dart_tool/
+build/
+
+# IDE
+.vscode/
+.idea/
